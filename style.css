@@ -28,7 +28,7 @@ body {
 }
 
 .hero {
-  height: 100vh;
+  min-height: 720px;
 
   background-color: var(--gray-600);
   background-image: url("./assets/icons/Background_Intro.png");
@@ -39,6 +39,7 @@ body {
   display: flex;
   justify-content: center;
   align-items: center;
+  position: relative;
 }
 
 .hero-content {
@@ -168,4 +169,111 @@ h1 {
   font-size: 16px;
 
   color: var(--gray-200);
+}
+
+/* PROJETOS */
+
+.projects {
+  background-color: var(--gray-500);
+
+  padding: 72px 120px 144px;
+}
+
+/* Título da seção */
+
+.projects-header {
+  text-align: center;
+
+  margin-bottom: 56px;
+}
+
+.projects-header p {
+  font-family: var(--font-subtitle);
+  font-size: 20px;
+  line-height: 120%;
+
+  color: var(--color-red);
+
+  margin-bottom: 8px;
+}
+
+.projects-header h2 {
+  font-family: var(--font-title);
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 120%;
+
+  color: var(--gray-100);
+}
+
+/* Grade dos projetos */
+
+.projects-grid {
+  width: 100%;
+  max-width: 1040px;
+
+  margin: 0 auto;
+
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+/* Card */
+
+.project-card {
+  background-color: var(--gray-400);
+
+  padding: 12px;
+
+  border-radius: 12px;
+}
+
+/* Imagem do projeto */
+
+.project-card > img {
+  width: 100%;
+  height: 156px;
+
+  display: block;
+
+  object-fit: cover;
+
+  border-radius: 8px;
+}
+
+/* Título do projeto */
+
+.project-card h3 {
+  font-family: var(--font-title);
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 120%;
+
+  color: var(--gray-100);
+
+  margin-top: 20px;
+  margin-bottom: 8px;
+}
+
+/* Descrição do projeto */
+
+.project-card p {
+  font-family: var(--font-text);
+  font-size: 14px;
+  line-height: 140%;
+
+  color: var(--gray-200);
+}
+
+.arrow-down {
+  position: absolute;
+
+  width: 32px;
+  height: 32px;
+
+  left: 50%;
+  bottom: 32px;
+
+  transform: translateX(-50%);
 }
